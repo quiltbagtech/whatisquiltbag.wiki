@@ -167,39 +167,37 @@ Emily asks:
 
 Claudina talks about SassConf and GothamSass Code of Conduct
 
-bit.ly/yobehave
-Based on the Geek Feminism Code of Conduct
-Currently working on a new Code of Conduct
-
-It applies not only to attendees but also sponsors, boothers, and speakers.
+* bit.ly/yobehave
+* Based on the Geek Feminism Code of Conduct
+* Currently working on a new Code of Conduct
+* It applies not only to attendees but also sponsors, boothers, and speakers.
 	Go through it with all these people deliberately.
-
-If you're violating the Code of Conduct at the conference and someone reports you, they
+* If you're violating the Code of Conduct at the conference and someone reports you, they
 	escort you out with no refund.
 	Still need a way to discuss what's happened afterwards with the violator.
+* One specific contact person to report to. (It's Claudina.)
+	* Wear something special to show that you're the contact person.
+	* Phone number & email address is known.
+	* Still need more people / alternative ways of reporting.
 
-One specific contact person to report to. (It's Claudina.)
-	Wear something special to show that you're the contact person.
-	Phone number & email address is known.
-	Still need more people / alternative ways of reporting.
-
-Rules around official Twitter usage need work.
-	There was an accidental "you guys..."
-	Emily asks: What about personal accounts referencing SassConf?
+* Rules around official Twitter usage need work.
+	* There was an accidental "you guys..."
+	* Emily asks: What about personal accounts referencing SassConf?
 		Claudina says: Good idea, we should think about that!
 
-Will need to figure out guidelines for GitHub usage.
+* Will need to figure out guidelines for GitHub usage.
 	Plan to discuss issues in the Issue Tracker.  Code of Conduct???
 
-Will start reviewing talks for Code of Conduct stuff (and font sizes).
+* Will start reviewing talks for Code of Conduct stuff (and font sizes).
 
-So far, there haven't been problems at the conference. However, there have been 
+* So far, there haven't been problems at the conference. However, there have been 
 	problems online with imagery. They got resolved in a GitHub issues thread.
 
 Sonali asks:
 
 	How's the gender demographic at SassConf? Usually there's an annoying stereotype of
 		men for server side, women for front end.  
+
 Claudina answers:
 
 	It's still slightly skewed toward male. We're working on more outreach.
