@@ -15,4 +15,4 @@ When you go into the edit pane, it's all plain text. There's some simple markup 
 ### Wait, wtf is github??
 This [article](http://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/) has a good succinct explanation of what git and github are. 
 
-If you want to dive deeper, try [this article](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1), which is just as beginner-friendly but gets a lot more technical. 
+If you want to dive deeper, try [this article](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1), which is just as beginner-friendly but gets a lot more technical. You don't need to know any of this stuff to edit the wiki, btw.
