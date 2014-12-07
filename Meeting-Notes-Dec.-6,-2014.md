@@ -38,37 +38,38 @@ TODAY'S MINUTES
 Miriam talks about NYC Pinball League Code of Conduct:
 
 Takeaways:
-		1. Be as specific as possible about what constitutes harrassment or rule violation.
-		2. Allow for nuance. Don't let something slide just b/c it wasn't on the list.
-		3. Figure out the needs & personalities of the group & build Code of Conduct around that.
-		4. Never say "work it out amongst yourselves" if the conflict has social power imbalances at its core. (Gender, cis/trans, race, etc.)
-		5. Make it easy to report a violation and don't set arbitrary time limits or methods you can report it. Let the person affected report as they are comfortable.
-		6. Be aware/inclusive of different communication styles. 
-			Make sure quiet people aren't talked over.
-		7. Some people may find it scarier to talk about serious issues in person than via text
-			(trans people with voice dysphoria for example).
+
+1. Be as specific as possible about what constitutes harrassment or rule violation.
+2. Allow for nuance. Don't let something slide just b/c it wasn't on the list.
+3. Figure out the needs & personalities of the group & build Code of Conduct around that.
+4. Never say "work it out amongst yourselves" if the conflict has social power imbalances at its core. (Gender, cis/trans, race, etc.)
+5. Make it easy to report a violation and don't set arbitrary time limits or methods you can report it. Let the person affected report as they are comfortable.
+6. Be aware/inclusive of different communication styles. 
+    Make sure quiet people aren't talked over.
+7. Some people may find it scarier to talk about serious issues in person than via text
+    (trans people with voice dysphoria for example).
 
 A Question:
 	How do you end up with a diverse group that decides on violations, without being tokenistic?
 
 Other Details:
 
-	95% white, 90% men. Miriam's probably the only trans person.
-	She's on an all-women team.
+* 95% white, 90% men. Miriam's probably the only trans person.
+* She's on an all-women team.
 
-	Code of Conduct "have fun / play fair" is source of tension.
-		Are we here to have a good time or achieve our stated purpose?
-		Some rules have clear consequences for violations, some are very unclear.
-			Technical violations have clear consequences, but interpersonal aggressions /
+* Code of Conduct "have fun / play fair" is source of tension.
+        * Are we here to have a good time or achieve our stated purpose?
+	* Some rules have clear consequences for violations, some are very unclear.
+	* Technical violations have clear consequences, but interpersonal aggressions /
 				micro-aggressions unclear.
-			It DOESN'T WORK to keep the social rules vague & "come to an agreement" later.
+	* It DOESN'T WORK to keep the social rules vague & "come to an agreement" later.
 			"Writing a check that your ass can't cash."
-		There's only one person who determines whether a rule has been broken.
+	* There's only one person who determines whether a rule has been broken.
 			That's not good.
 
 Group Discussion:
 
-	Emily says:
+       Emily says:
 		From an anarchist group in Germany:
 		If you're racist or misogynist here, "the party is over for you tonight."" You need to 	
 			leave, and we will discuss it with you, but not right now.
