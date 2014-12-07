@@ -11,7 +11,6 @@ _Add your notes and ideas below. If you prefer, you could create a new page for 
 ### Person
 Notes here
 
-
 ----
 
 ### Robyn
@@ -26,6 +25,19 @@ Some things I see QUILTBAG++ doing:
 
 ----
 
+### Person
+Notes here
 
+----
+
+### Person
+Notes here
+
+----
+
+### Person
+meow meow meow!
+
+----
 
 
