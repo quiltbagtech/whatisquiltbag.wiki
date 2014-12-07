@@ -85,26 +85,27 @@ Sonali talks about Hacker School's Social Rules.
 
 Handling Micro-Aggressions, for less dire offenses:
 
-	Created phrases for calling out micro-aggressions in a non-scary way,
-		to allow for not already knowing something & asking questions / 
-		avoid impostor syndrome. This is parallel with creating a learning environment
-		where people aren't afraid to ask questions:
-	1. No feigning surprise. "What do you mean you don't know ...?" =>
-		"Hey, don't feign surprise!"
-	2. No "Well, actually..." for showing superior knowledge without adding a positive 	
-		contribution to the conversation.
-		"Hey, don't well actually!"
-	3. No "Backseat Driving." 
-			Don't jump into somebody else's conversation suddenly to spot correct / make 
-				unsolicited suggestions. 
-			You can either: (A) Let them figure it out themselves, or
-				(B) Ask nicely if they'd like some input (now, or later at lunch) and if so,
-				get the background on their process so far & then offer suggestions.
-	4. No "Subtle -isms" -- This is more complicated and needs more specificity than it currently has.
-		Don't say "I'm being a Nazi" to a German.
-		Don't say, "Hey guys / dudes, etc."
-		Make sure to include everybody in the conversation / don't avoid eye-contact in ways 
-			that exclude people or encourage impostor syndrome in women / trans people / etc.
+Created phrases for calling out micro-aggressions in a non-scary way,
+	to allow for not already knowing something & asking questions / 
+	avoid impostor syndrome. This is parallel with creating a learning environment
+	where people aren't afraid to ask questions:
+1. No feigning surprise. "What do you mean you don't know ...?" =>
+	"Hey, don't feign surprise!"
+2. No "Well, actually..." for showing superior knowledge without adding a positive 	
+	contribution to the conversation.
+	"Hey, don't well actually!"
+3. No "Backseat Driving." 
+		Don't jump into somebody else's conversation suddenly to spot correct / make 
+			unsolicited suggestions. 
+		You can either: (A) Let them figure it out themselves, or
+			(B) Ask nicely if they'd like some input (now, or later at lunch) and if so,
+			get the background on their process so far & then offer suggestions.
+4. No "Subtle -isms" -- This is more complicated and needs more specificity than it currently has.
+	Don't say "I'm being a Nazi" to a German.
+	Don't say, "Hey guys / dudes, etc."
+	Make sure to include everybody in the conversation / don't avoid eye-contact in ways 
+		that exclude people or encourage impostor syndrome in women / trans people / etc.
+
 
 Group Discussion:
 
