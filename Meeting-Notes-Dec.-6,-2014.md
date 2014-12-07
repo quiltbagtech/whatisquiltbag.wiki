@@ -35,7 +35,7 @@ TODAY'S MINUTES
 
 -------------------
 
-Miriam talks about NYC Pinball League Code of Conduct:
+### Miriam talks about NYC Pinball League Code of Conduct:
 
 Takeaways:
 
@@ -67,7 +67,7 @@ Other Details:
 	* There's only one person who determines whether a rule has been broken.
 			That's not good.
 
-Group Discussion:
+**Group Discussion:**
 
 Emily says:
 
@@ -80,8 +80,9 @@ Miriam asks:
 
 ------------------
 
-Sonali talks about Hacker School's Social Rules.
-	30% international, can lead to subtle aggressions based on language.
+### Sonali talks about Hacker School's Social Rules.
+
+30% international, can lead to subtle aggressions based on language.
 
 Handling Micro-Aggressions, for less dire offenses:
 
@@ -107,8 +108,7 @@ where people aren't afraid to ask questions:
 	Make sure to include everybody in the conversation / don't avoid eye-contact in ways 
 		that exclude people or encourage impostor syndrome in women / trans people / etc.
 
-
-Group Discussion:
+**Group Discussion:**
 
 Roo asks:
 
@@ -165,9 +165,9 @@ Emily asks:
 
 -------------
 
-Claudina talks about SassConf and GothamSass Code of Conduct
+### Claudina talks about SassConf and GothamSass Code of Conduct
 
-* bit.ly/yobehave
+* http://bit.ly/yobehave
 * Based on the Geek Feminism Code of Conduct
 * Currently working on a new Code of Conduct
 * It applies not only to attendees but also sponsors, boothers, and speakers.
@@ -193,6 +193,8 @@ Claudina talks about SassConf and GothamSass Code of Conduct
 * So far, there haven't been problems at the conference. However, there have been 
 	problems online with imagery. They got resolved in a GitHub issues thread.
 
+** Group Discussion**
+
 Sonali asks:
 
 	How's the gender demographic at SassConf? Usually there's an annoying stereotype of
@@ -205,7 +207,7 @@ Claudina answers:
 
 -----------
 
-Ariel talks about online communities, specifically Queer Exchange
+### Ariel talks about online communities, specifically Queer Exchange
 
 	The difficulty of being an anti-oppression space that isn't about politics.
 
@@ -246,8 +248,7 @@ POC and Trans people don't want to be moderators, because they already deal with
 
 How do you reset an online community like this?
 
-Group Discussion:
-
+**Group Discussion:**
 
 Damien says:
 
