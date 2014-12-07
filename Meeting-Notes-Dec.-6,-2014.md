@@ -21,8 +21,9 @@ Present:
 
 -------------------
 
-Next Meeting: Saturday, January 3rd
-Topic: The Purpose Of Our Group, Finding Points of Unity
+**Next Meeting: Saturday, January 3rd**
+
+**Topic:** The Purpose Of Our Group, Finding Points of Unity
 
 Robyn will create a GitHub Wiki.
 We can post our own brainstorms before the next meeting, but not debate points yet.
