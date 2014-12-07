@@ -247,29 +247,36 @@ Because we already live in an oppressive society, as a moderator, you have to fi
 
 Group Discussion:
 
-	Damien says:
-		Expecting moderators to fix an entire oppressive community is paternalistic.
-		Better to give everybody tools for facilitation and mediation. 
-		How do you decentralize without everybody constantly policing each other?
 
-	Sonali says:
-		Limit your +1 and yay on a widely distributed mailing list.
-		Make sure that your contributions are relevant.
+Damien says:
 
-	Ariel says:
-		Clarity is better than ambiguity b/c large group slides toward mainstream oppressive 	norms.
-		How do you create pushback against those slides in a group that isn't about discussing 
-			that.
+	* Expecting moderators to fix an entire oppressive community is paternalistic.
+	* Better to give everybody tools for facilitation and mediation. 
+	* How do you decentralize without everybody constantly policing each other?
 
-	Sonali says:
-		Define what is a flame war and how to shut it down.
+Sonali says:
 
-	Emily says:
-		Make it clear what the stated purpose of the group is.
-		Find out what people want it to be via a survey?
-		Clarity purpose for what this is => ability to create rules.
-		So, this QUILTBAG++ -- what's its purpose? When we know that, we can start to know
-			how to engage.
+	* Limit your +1 and yay on a widely distributed mailing list.
+	* Make sure that your contributions are relevant.
 
-	Alison says:
-		We can create points of unity for our purpose.  
+Ariel says:
+
+	* Clarity is better than ambiguity b/c large group slides toward mainstream oppressive 	norms.
+	* How do you create pushback against those slides in a group that isn't about discussing 
+		that.
+
+Sonali says:
+
+	* Define what is a flame war and how to shut it down.
+
+Emily says:
+
+	* Make it clear what the stated purpose of the group is.
+	* Find out what people want it to be via a survey?
+	* Clarity purpose for what this is => ability to create rules.
+	* So, this QUILTBAG++ -- what's its purpose? When we know that, we can start to know
+		how to engage.
+
+Alison says:
+
+	* We can create points of unity for our purpose.  
