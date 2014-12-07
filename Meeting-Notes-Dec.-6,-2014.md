@@ -4,18 +4,19 @@ QUILTBAG++ Meeting Minutes
 December 6, 2014
 
 Present:
-Claudina
-Robyn
-Sonali
-Alison
-Miriam
-Sophie
-Roo
-Emily
-Lucian
-Niko
-Damien
-Ariel
+
+* Claudina
+* Robyn
+* Sonali
+* Alison
+* Miriam
+* Sophie
+* Roo
+* Emily
+* Lucian
+* Niko
+* Damien
+* Ariel
 
 -------------------
 
