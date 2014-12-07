@@ -25,8 +25,10 @@ Some things I see QUILTBAG++ doing:
 
 ----
 
-### Person
-Notes here
+### Roo
+* I'm excited about the network of folks supporting each other in this work. As diverse as our work is, there are some patterns of behavior that many of us come up against that would be nice to have solidarity around.
+* I can offer sysadmin skills and resources to helping build and maintain infrastructure for the group itself once there are decisions about what sort of infrastructure if any that we want to have
+** eg domain, email, hosting, etc.
 
 ----
 
@@ -39,5 +41,4 @@ Notes here
 meow meow meow!
 
 ----
-
 
