@@ -86,9 +86,10 @@ Sonali talks about Hacker School's Social Rules.
 Handling Micro-Aggressions, for less dire offenses:
 
 Created phrases for calling out micro-aggressions in a non-scary way,
-	to allow for not already knowing something & asking questions / 
-	avoid impostor syndrome. This is parallel with creating a learning environment
-	where people aren't afraid to ask questions:
+to allow for not already knowing something & asking questions / 
+avoid impostor syndrome. This is parallel with creating a learning environment
+where people aren't afraid to ask questions:
+
 1. No feigning surprise. "What do you mean you don't know ...?" =>
 	"Hey, don't feign surprise!"
 2. No "Well, actually..." for showing superior knowledge without adding a positive 	
