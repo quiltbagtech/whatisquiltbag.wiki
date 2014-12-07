@@ -210,40 +210,41 @@ Ariel talks about online communities, specifically Queer Exchange
 	The difficulty of being an anti-oppression space that isn't about politics.
 
 Because we already live in an oppressive society, as a moderator, you have to figure out how to avoid being oppressive in your assessment of violations.
-	1. We're going to be more likely to kick you out if you're on the privileged side of the argument.
-	2. You're not allowed to post if it's not helping further the conversation about how to sell a sofa.
-		("Well actually..." to prove how politically progressive you are, as opposed to
-		a legit call-out.)
-	3. Need social norms for responding to call-outs in a way that doesn't derail.
 
-	15,000+ NYC Queer Exchange Facebook Group (for exchanging ITEMS)
-		There are now 40+ regional groups.
-		All this was started by Robyn, who apologizes profusely.
+1. We're going to be more likely to kick you out if you're on the privileged side of the argument.
+2. You're not allowed to post if it's not helping further the conversation about how to sell a sofa.
+	("Well actually..." to prove how politically progressive you are, as opposed to
+	a legit call-out.)
+3. Need social norms for responding to call-outs in a way that doesn't derail.
 
-	The guidelines say: 
-		you can exchange items
-		you can exchange information about how to find a queer-friendly doctor, barber, etc.
-		you can post your crowd-funding requests, about once a week
+15,000+ NYC Queer Exchange Facebook Group (for exchanging ITEMS)
+	There are now 40+ regional groups.
+	All this was started by Robyn, who apologizes profusely.
 
-	The size has resulted in:
-		discussions, arguments, oppressive interactions
-		everybody has different experiences of what these are / moments when that gets hit for 
-			people
-			(Example: "Resources? I don't feel safe in my neighborhood."
-					"I'm from that neighborhood, you're talking about my family.")
+The guidelines say: 
+	you can exchange items
+	you can exchange information about how to find a queer-friendly doctor, barber, etc.
+	you can post your crowd-funding requests, about once a week
 
-	What is to one person an intensely personal stab in the gut, is another person's whatever.
-		It doesn't always break down by demographic identity. Disagreements within identity 
-			groups too.
+The size has resulted in:
+	discussions, arguments, oppressive interactions
+	everybody has different experiences of what these are / moments when that gets hit for 
+		people
+		(Example: "Resources? I don't feel safe in my neighborhood."
+				"I'm from that neighborhood, you're talking about my family.")
 
-	Facebook has shitty moderation tools.
+What is to one person an intensely personal stab in the gut, is another person's whatever.
+	It doesn't always break down by demographic identity. Disagreements within identity 
+		groups too.
 
-	OMG SeltzerGate.
+Facebook has shitty moderation tools.
 
-	POC and Trans people don't want to be moderators, because they already deal with too much
-		racism / transphobia in their daily lives without being a Queer Exchange moderator.
+OMG SeltzerGate.
 
-	How do you reset an online community like this?
+POC and Trans people don't want to be moderators, because they already deal with too much
+	racism / transphobia in their daily lives without being a Queer Exchange moderator.
+
+How do you reset an online community like this?
 
 Group Discussion:
 
