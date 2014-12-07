@@ -1,7 +1,8 @@
-QUILTBAG++ Meeting Minutes
-	Topic: Codes of Conduct and Community Guidelines
-	Lovingly Typed for You By Lucian (also attached as .txt)
-December 6, 2014
+## QUILTBAG++ Meeting Minutes, December 6, 2014
+
+**Topic:** Codes of Conduct and Community Guidelines
+
+_Lovingly Typed for You By Lucian_
 
 Present:
 
