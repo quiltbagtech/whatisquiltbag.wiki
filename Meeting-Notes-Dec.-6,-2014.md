@@ -69,11 +69,13 @@ Other Details:
 
 Group Discussion:
 
-       Emily says:
+Emily says:
+
 		From an anarchist group in Germany:
 		If you're racist or misogynist here, "the party is over for you tonight."" You need to 	
 			leave, and we will discuss it with you, but not right now.
-	Miriam asks:
+Miriam asks:
+
 		But what do you do about micro-aggressions?
 
 ------------------
@@ -98,7 +100,7 @@ Handling Micro-Aggressions, for less dire offenses:
 			You can either: (A) Let them figure it out themselves, or
 				(B) Ask nicely if they'd like some input (now, or later at lunch) and if so,
 				get the background on their process so far & then offer suggestions.
-	4. No "Subtleisms" -- This is more complicated and needs more specificity than it currently has.
+	4. No "Subtle -isms" -- This is more complicated and needs more specificity than it currently has.
 		Don't say "I'm being a Nazi" to a German.
 		Don't say, "Hey guys / dudes, etc."
 		Make sure to include everybody in the conversation / don't avoid eye-contact in ways 
@@ -106,48 +108,58 @@ Handling Micro-Aggressions, for less dire offenses:
 
 Group Discussion:
 
-	Roo asks:
-		When you call someone out, how much & how are you expected to explain what went wrong, &
-			how to bring us back to what we were doing?
+Roo asks:
 
-	Sonali says:
-		Everyone has facilitating skills to help mediate.
+	When you call someone out, how much & how are you expected to explain what went wrong, &
+		how to bring us back to what we were doing?
 
-	Lucian asks:
-		How to avoid a spiral of defensiveness when somebody gets called out?
+Sonali says:
 
-	Sonali says:
-		Every meeting starts with a mini-speech about the social rules, including:
-			how to call someone out
-			how to respond when someone calls you out:
-				acknowledge you made a mistake, apologize, move on
-		If things get really bad, there does have to be someone designated to mediate.
+	Everyone has facilitating skills to help mediate.
 
-	Damien says:
-		Develop a casual attitude toward fucking up.
-			i.e. "This is a mistake, and I have to fix it, but it's not a disaster."
+Lucian asks:
 
-	Sophie asks:
-		Do people call out subtleisms against people who aren't present in the room? 
-			(Example: someone says something subtly racist in a room full of white people.)
-		Sonali says: yes.
+	How to avoid a spiral of defensiveness when somebody gets called out?
 
-	Miriam asks:
-		Have you seen this fail? How does it fail?
+Sonali says:
 
-	Sonali responds:
-		It's hard to know how to provide support for mental illness or trauma, if a person is
-			suffering and also breaking social norms.
-		How do you handle people being disruptive, but not actually oppressive?
-			(Like talking too loudly or something.)
+	Every meeting starts with a mini-speech about the social rules, including:
+		how to call someone out
+		how to respond when someone calls you out:
+			acknowledge you made a mistake, apologize, move on
+	If things get really bad, there does have to be someone designated to mediate.
 
-	Roo says:
-		You have to do more work when something isn't part of the social rules. Don't let it slide.
+Damien says:
 
-	Emily asks:
-		About "well actually..." it's not just the phrase, it's also a dynamic. Do people call 
-			it out without the phrase?
-		Sonali says: Yes. "Well actually" is just a code phrase for this dynamic.
+	Develop a casual attitude toward fucking up.
+		i.e. "This is a mistake, and I have to fix it, but it's not a disaster."
+
+Sophie asks:
+
+	Do people call out subtleisms against people who aren't present in the room? 
+		(Example: someone says something subtly racist in a room full of white people.)
+	Sonali says: yes.
+
+Miriam asks:
+
+	Have you seen this fail? How does it fail?
+
+Sonali responds:
+
+	It's hard to know how to provide support for mental illness or trauma, if a person is
+		suffering and also breaking social norms.
+	How do you handle people being disruptive, but not actually oppressive?
+		(Like talking too loudly or something.)
+
+Roo says:
+
+	You have to do more work when something isn't part of the social rules. Don't let it slide.
+
+Emily asks:
+
+	About "well actually..." it's not just the phrase, it's also a dynamic. Do people call 
+		it out without the phrase?
+	Sonali says: Yes. "Well actually" is just a code phrase for this dynamic.
 
 -------------
 
