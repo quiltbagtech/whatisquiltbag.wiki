@@ -20,7 +20,7 @@ Some things I see QUILTBAG++ doing:
 * Teach each other new skills -- workshops, informal presentations, an un-conference, or even a conference-conference.
 * Offer tech workshops to people in the community who aren't techies but want to learn -- demystifying technology for more queer and trans people; opening up economic opportunities, esp. for people without access to higher ed or for-profit tech training.
 * Host hack-a-thons focused on building QT-oriented projects; partner with local community-based organizations to identify community needs.
-* Get queer and trans techies together to support each other around working in the often-hostile tech world, to talk geeky to each other, eat cookies, and feel inspired that tech isn't going to be all white straight cis dudes forever. 
+* Get queer and trans techies together to support each other around working in the often-hostile tech world, to talk geeky to each other, eat cookies, and inspire each other. 
 *  Build alliances between techies and non-techies, so that users and makers are both in on the discussion around improving the tech landscape for queer and trans people in NYC.
 
 ----
