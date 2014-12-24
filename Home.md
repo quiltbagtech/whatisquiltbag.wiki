@@ -32,8 +32,10 @@ Some things I see QUILTBAG++ doing:
 
 ----
 
-### Person
-Notes here
+### Lucian
+* We identify tech services for QUILTBAGz that are needed or wanted, and don't currently exist. Then we can propose and discuss features and goals, and ultimately form working groups to build them.  
+* There are already some queer tech projects underway that need collaborators or signal-boosting (for example, one bathrooms mobile app, one burgeoning QTPOC-run social network that I can think of).  I'd like us to commit to researching what's already out there and potentially working in coalition with cool existing projects, and avoid the all-too-common techie impulse to be the hero / reinvent the wheel / repeat somebody else's work but get noticed because of whatever privilege / etc.  
+* I'd like us to be available to each other for peer support & resource-sharing around job searching and navigating the workplace while QUILTBAG in the tech world.  
 
 ----
 
