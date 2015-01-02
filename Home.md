@@ -16,7 +16,7 @@ Notes here
 ### Robyn
 Some things I see QUILTBAG++ doing:
 
-* Improve the tech tools for queer and trans people in NYC, including but not limited to social media. For example, a mobile app for finding gender-neutral restrooms; a barter site for local goods and services. (Not suggesting these projects, just trying to think of tech-but-not-social-media examples.)
+* Improve the tech tools for queer and trans people in NYC, including but not limited to social media.
 * Teach each other new skills -- workshops, informal presentations, an un-conference, or even a conference-conference.
 * Offer tech workshops to people in the community who aren't techies but want to learn -- demystifying technology for more queer and trans people; opening up economic opportunities, esp. for people without access to higher ed or for-profit tech training.
 * Host hack-a-thons focused on building QT-oriented projects; partner with local community-based organizations to identify community needs.
