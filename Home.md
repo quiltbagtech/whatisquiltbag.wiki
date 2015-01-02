@@ -43,3 +43,9 @@ Some things I see QUILTBAG++ doing:
 meow meow meow!
 
 ----
+
+### Sonali
+
+* Nurture a positive environment for the QUILTBAG++ community by building an in-person community (It's harder to be mean in person). Build a group that's *actually a safe-space for queer people in tech. 
+* Build self confidence to make presentations, run workshops and be part of the conversation in tech. Allow for deep programming conversations to happen here.
+* Have fun talking about programming and learning a lot of good habits form the Sass crew in the group already.
