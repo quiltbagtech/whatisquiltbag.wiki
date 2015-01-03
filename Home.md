@@ -63,3 +63,10 @@ meow meow meow!
 * Partner with other organizations that align with our goals
 * Open source all the things
 * Friends, inspiration
+
+----
+### Damien
+* intratech community skill sharing
+* extra tech community skill sharing
+* determine + hit an achievable goal at each meeting
+* general positivity
