@@ -48,11 +48,27 @@ It also seems like many people are interested in building tech things for the QU
 
 -- discussion follows here by topic rather than name --
 * Do we put social hour @ the beginning or the end - **end seems better** so it doesn't turn into only commercial stuff?
+
 * Beer and pizza? - do we need beer or not given ppl's different experiences around alcohol etc - **Let's just start with sober-only events - no reason not to.**
+
 * Instagram/social media policy - we need to be consistent about how we take photos, tag them, etc - **introduce these things @ the beginning every time.**
-* The joy of achievable goals: what are we going to do/what did we do? -- need to balance little/small projects with big/long term projects - the satisfaction of the game-making-a-thon 
+
+* The joy of achievable goals: what are we going to do/what did we do? -- need to balance little/small projects with big/long term projects - the satisfaction of the game-making-a-thon. This also applies to online work between meetings - be clear about what people need 
+
 * Speed-geeking - people sign up with little presentations and then you rotate every 10 minutes.
+
 * Monthly meeting and then spin-off groups/occasional longer events? Monthly meetings can have learning elements - 3 short presentations? -- hack along or hack after? 
+
 * People come in with problems/questions - a la the Ruby thing Shoshi(?) runs 
+
 * **Conference talk workshops,** helping each other with calls for papers and presentations, forming conference blocks/teams - support each other's excellence! Bring each other along!
-* 
+
+-- Infrastructure and Needs --
+To use:
+**1) Existing GitHub**
+
+**2) [Slack](https://slack.com)**: different channels (general, meta, housing, programming, an integration of the github)
+
+-- Discarded ideas for now --
+1) IRC? 
+2) HackerSchool internal software: forum-based software, works via email as well
