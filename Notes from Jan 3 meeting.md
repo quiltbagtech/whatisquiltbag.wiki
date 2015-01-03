@@ -1,3 +1,24 @@
+Summary of Discussion About Standard Meeting Agendas:
+
+1. Opener: friendly get comfy activities
+
+2. Themed skillshares / workshops / presentations
+	(includes workshopping potential conference talks, etc.)
+
+3. Build things together (that are useful for QUILTBAG++ people)
+
+4. Decide what's happening at the next meeting.
+
+5. Closer: announce your job / apprenticeship / conference needs & share opportunities
+
+
+occasionally we have things like:
+-- a two-day hackathon where we get into groups and make complete projects
+-- a party / social hour
+
+--------
+
+
 **Sonali:** is interested in building a firm in-person community before we do any kind of online community. Down with moderating! Online spaces have dangerous patterns. Build small, build slow.
 
 **Lucian:** everyone is saying they want skillshares. So definitely a purpose is for QUILTBAG workshops, tech skill shares (eg, "today miriam will tell us about color things in javascript!") 
