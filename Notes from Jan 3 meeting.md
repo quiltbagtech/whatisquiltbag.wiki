@@ -72,3 +72,7 @@ To use:
 -- Discarded ideas for now --
 1) IRC? 
 2) HackerSchool internal software: forum-based software, works via email as well
+
+For next time:
+* Solidify meeting agendas - please reply about these ideas!
+* Solidify code of conduct - please put thoughts in ahead of time!
