@@ -49,3 +49,17 @@ meow meow meow!
 * Nurture a positive environment for the QUILTBAG++ community by building an in-person community (It's harder to be mean in person). Build a group that's *actually a safe-space for queer people in tech. 
 * Build self confidence to make presentations, run workshops and be part of the conversation in tech. Allow for deep programming conversations to happen here.
 * Have fun talking about programming and learning a lot of good habits form the Sass crew in the group already.
+
+----
+
+### Alison
+
+* Give people an opportunity to share projects and ideas
+* Foster collaboration
+* Provide opportunities for sharing knowledge through workshops, pair programing, testing out a conference talk, and any other format people are interested in. 
+* Build a network for jobs
+* A safe space to talk about issues (or successes!) in our workplace/tech scene
+* Build tech services that are needed in the larger QUILTBAG++ community. Start with lots of research, talk to others, see who else is working to solve the same problem and see if there are opportunities for collaboration/ support. If there is a need, form a working group to address this need.
+* Partner with other organizations that align with our goals
+* Open source all the things
+* Friends, inspiration
