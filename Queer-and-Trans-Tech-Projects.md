@@ -11,3 +11,5 @@ One Plus Love, queer dating/social networking http://www.onepluslove.com/
 Queers Without Hacks, "Queer Open Source Dating" https://github.com/luciankahn/queers-without-hacks
 
 Lesbians Who Tech / Queer Women Who Tech http://lesbianswhotech.org/
+
+Palante Tech "worker cooperative that provides tech consulting services to progressive nonprofit, social justice, activist and community organizations" - http://palantetech.coop/
