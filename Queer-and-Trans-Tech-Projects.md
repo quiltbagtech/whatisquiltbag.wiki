@@ -15,3 +15,5 @@ Queers Without Hacks, "Queer Open Source Dating" https://github.com/luciankahn/q
 Lesbians Who Tech / Queer Women Who Tech http://lesbianswhotech.org/
 
 Palante Tech "worker cooperative that provides tech consulting services to progressive nonprofit, social justice, activist and community organizations" - http://palantetech.coop/
+
+Trans Tech - Chicago-based trans-led creative services firm with training/apprenticeships for trans people - http://transtechsocial.org/
