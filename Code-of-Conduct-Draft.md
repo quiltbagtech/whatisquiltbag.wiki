@@ -51,3 +51,10 @@ _On Calling People Out_
 * How do you handle people being disruptive, but not actually oppressive? (Like talking too loudly or something.)
 * You're not allowed to call out just to prove how politically progressive you are, esp if it's not helping the convo at hand. I.e., a "well-actually" of call-outs
 * Empower everybody w/ tools for facilitation and mediation. But how do you do that with everybody constantly policing each other? (the *constant* policing is maybe a bigger problem online than in person)
+* Every meeting starts with a mini-speech about the social rules, including how to call someone out, how to respond when someone calls you out: acknowledge you made a mistake, apologize, move on
+
+_On Setting Rules_
+* Be specific!
+* Be agile enough to deal with problems that come up that haven't been anticipated, and therefore aren't in your code of conduct.
+* Rules around microaggressions, respectfulness, and acknowledgement of structural oppression, VS rules around outright harassment (gamergate-style terribleness) --- not always a bright line, but the consequences could be very different. 
+* If you're violating the Code of Conduct at the conference and someone reports you, they escort you out with no refund. Still need a way to discuss what's happened afterwards with the violator. (from SASS Conf)
