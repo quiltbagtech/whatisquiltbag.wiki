@@ -58,3 +58,4 @@ _On Setting Rules_
 * Be agile enough to deal with problems that come up that haven't been anticipated, and therefore aren't in your code of conduct.
 * Rules around microaggressions, respectfulness, and acknowledgement of structural oppression, VS rules around outright harassment (gamergate-style terribleness) --- not always a bright line, but the consequences could be very different. 
 * If you're violating the Code of Conduct at the conference and someone reports you, they escort you out with no refund. Still need a way to discuss what's happened afterwards with the violator. (from SASS Conf)
+* (as above) Every event starts with intro to the rules ... everyone must explicitly agree (as opposed to a conference where it might be on the web site but never mentioned.)
