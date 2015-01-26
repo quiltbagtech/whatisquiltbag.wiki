@@ -18,3 +18,35 @@ Adapting from the various CoCs we talked about, and others available online (lik
 
 
 These may not need to be broken apart into separate categories in the final draft ... just thinking of ways to start the brainstorm.)
+
+=====
+
+### Selected Codes, Rules, Notes, Ideas, Questions taken from Dec. meeting notes
+
+_From Miriam:_ 
+
+1. Be as specific as possible about what constitutes harrassment or rule violation.
+1. Allow for nuance. Don't let something slide just b/c it wasn't on the list.
+1. Figure out the needs & personalities of the group & build Code of Conduct around that.
+1. Never say "work it out amongst yourselves" if the conflict has social power imbalances at its core. (Gender, cis/trans, race, etc.)
+1. Make it easy to report a violation and don't set arbitrary time limits or methods you can report it. Let the person affected report as they are comfortable.
+1. Be aware/inclusive of different communication styles. Make sure quiet people aren't talked over.
+1. Some people may find it scarier to talk about serious issues in person than via text (trans people with voice dysphoria for example).
+
+_From Sonali, Hacker School Social Rules:_
+
+1. No feigning surprise. "What do you mean you don't know ...?" => "Hey, don't feign surprise!"
+1. No "Well, actually..." for showing superior knowledge without adding a positive
+1. contribution to the conversation. "Hey, don't well actually!"
+1. No "Backseat Driving." Don't jump into somebody else's conversation suddenly to spot correct / make unsolicited suggestions. You can either: (A) Let them figure it out themselves, or (B) Ask nicely if they'd like some input (now, or later at lunch) and if so, get the background on their process so far & then offer suggestions.
+1. No subtle "-isms" -- This is more complicated and needs more specificity than it currently has. Don't say "I'm being a Nazi" to a German. Don't say, "Hey guys / dudes, etc." Make sure to include everybody in the conversation / don't avoid eye-contact in ways that exclude people or encourage impostor syndrome in women / trans people / etc.
+    * Q: is a subtle -ism another term for a microaggression? 
+
+
+_On Calling People Out_
+
+* When you call someone out, how much & how are you expected to explain what went wrong, & how to bring us back to what we were doing? Need social norms for responding to call-outs in a way that doesn't derail.
+* How to avoid a spiral of defensiveness when somebody gets called out?
+* Develop a casual attitude toward fucking up, i.e. "This is a mistake, and I have to fix it, but it's not a disaster."
+* How do you handle people being disruptive, but not actually oppressive? (Like talking too loudly or something.)
+* You're not allowed to call out just to prove how politically progressive you are, esp if it's not helping the convo at hand. I.e., a "well-actually" of call-outs
