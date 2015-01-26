@@ -11,10 +11,10 @@ Adapting from the various CoCs we talked about, and others available online (lik
 * 
 
 
-## Codes/ Rules
+## Codes /  Rules 
 
-*
+* 
 * 
 
 
-(These may not need to be broken apart into separate categories in the final draft ... just thinking of ways to start the brainstorm.)
+These may not need to be broken apart into separate categories in the final draft ... just thinking of ways to start the brainstorm.)
