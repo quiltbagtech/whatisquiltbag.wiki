@@ -50,3 +50,4 @@ _On Calling People Out_
 * Develop a casual attitude toward fucking up, i.e. "This is a mistake, and I have to fix it, but it's not a disaster."
 * How do you handle people being disruptive, but not actually oppressive? (Like talking too loudly or something.)
 * You're not allowed to call out just to prove how politically progressive you are, esp if it's not helping the convo at hand. I.e., a "well-actually" of call-outs
+* Empower everybody w/ tools for facilitation and mediation. But how do you do that with everybody constantly policing each other? (the *constant* policing is maybe a bigger problem online than in person)
