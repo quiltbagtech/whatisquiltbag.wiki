@@ -6,10 +6,10 @@ Next Meeting: March 7, 2015 2pm-4pm
   Topic: Finalizing the Code of Conduct
 
 Between Now And Next Meeting:
-  -- Claudina has made a GitHub markdown page for the Code of Conduct.
-  -- Miriam will write up a how-to for contributing to the Code of Conduct on GitHub, and put this in the wiki under "How To Contribute To The Code of Conduct."
-  -- Everybody continue writing the Code of Conduct, either following Miriam's instructions in "How To Contribute To The Code of Conduct," or by leaving comments on lines of the Code of Conduct in browser.
-  -- Consider discussing wording and ideas on Slack with the group while doing this.
+  * Claudina has made a GitHub markdown page for the Code of Conduct.
+  * Miriam will write up a how-to for contributing to the Code of Conduct on GitHub, and put this in the wiki under "How To Contribute To The Code of Conduct."
+  * Everybody continue writing the Code of Conduct, either following Miriam's instructions in "How To Contribute To The Code of Conduct," or by leaving comments on lines of the Code of Conduct in browser.
+  * Consider discussing wording and ideas on Slack with the group while doing this.
 
 -----------
 Today's Meeting:
