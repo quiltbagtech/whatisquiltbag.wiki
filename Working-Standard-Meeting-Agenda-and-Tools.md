@@ -15,7 +15,9 @@ Meetings Contain One or Some Combination Of:
 * If this is a core-group meeting: decide what happens at the next meeting.
 * If this is a large/public meeting: announce the next meeting's topic, tell people where they can submit suggestions for future meeting topics.
 
-## 4. Closer: announce your job / apprenticeship / conference needs & share opportunities ~5 min.
+## 4. Closer: ~5 min
+* Announce your job / apprenticeship / 
+* Conference needs & share opportunities 
 
 ---
 
