@@ -1,3 +1,5 @@
+_Version 1.0.0_
+
 # Standard Meeting Agendas:
 
 ## 1. Opener: ~10 min
