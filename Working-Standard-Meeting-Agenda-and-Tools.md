@@ -8,6 +8,7 @@
 * Themed skillshares / workshops / presentations 
 * Workshopping potential conference talks, etc.)
 * Build things together (that are useful for QUILTBAG++ people)
+* occasionally we have things like: -- a two-day hackathon where we get into groups and make complete projects -- a party / social hour
 
 ## 3. The Next Meeting
 * If this is a core-group meeting: decide what happens at the next meeting.
@@ -16,7 +17,5 @@
 ## 4. Closer: announce your job / apprenticeship / conference needs & share opportunities
 
 ---
-
-* occasionally we have things like: -- a two-day hackathon where we get into groups and make complete projects -- a party / social hour
 
 * Standard Tools -- Will be this GitHub + a Slack
