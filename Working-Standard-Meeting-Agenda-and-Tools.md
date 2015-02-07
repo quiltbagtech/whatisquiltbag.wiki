@@ -9,7 +9,9 @@
 * Workshopping potential conference talks, etc.)
 * Build things together (that are useful for QUILTBAG++ people)
 
-## 3. Decide what's happening at the next meeting.
+## 3. The Next Meeting
+* If this is a core-group meeting: decide what happens at the next meeting.
+* If this is a large/public meeting: announce the next meeting's topic, tell people where they can submit suggestions for future meeting topics.
 
 ## 4. Closer: announce your job / apprenticeship / conference needs & share opportunities
 
