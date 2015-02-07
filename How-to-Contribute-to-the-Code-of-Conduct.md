@@ -12,3 +12,4 @@ To make a commit:
 * `git status` to see what's going on in your local version of the repository.
 * `git add [files]`, where `[files]` are the file paths to the changed files.
 * `git commit -m "a commit message"`, where `a commit message` is whatever you want the changes to be labelled with -- for instance, `git commit -m "changes code of conduct"`
+* finally, `git push origin code-of-conduct`
