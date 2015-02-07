@@ -8,6 +8,7 @@ _Sooo...._
 
 #### What are our guiding principles?
 
+Quiltbagnyc++ is a group trying to foster a respectful and accountable space. We want to provide guidelines and tools for being respectful, and in cases where that fails, guidelines and tools for being accountable. We acknowledge oppression exists in the world around us and we strive to avoid perpetuating these oppressions. We are working to remove barriers to participation for people who experience racism, sexism, misogyny, transphobia, transmisogyny, misogynoir, transmisogynoir, homophobia, femmephobia, classism, ageism, religious discrimination, ableism, fatphobia, and/or discrimination based on physical appearance, and avoid perpetuating these and other oppressions.
 
 #### What rules/ codes come out of them?
 
