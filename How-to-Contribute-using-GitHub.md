@@ -8,7 +8,7 @@ There are a few different ways to use GitHub and Git (the command-line tool that
 
 For certain types of files, especially README.md and other markdown-format files, you may want to edit the file directly on GitHub.
 
-For instance, let's say you are in the main repository for QUILTBAG++, and you want to modify the README.md file.
+For instance, let's say you are in the [main repository (or 'repo') for QUILTBAG++](https://github.com/quiltbagtech/whatisquiltbag), and you want to modify the README.md file.
 
 #### First: click on the name of the file you want to edit.
 ![](https://s3-us-west-2.amazonaws.com/s.cdpn.io/215332/quiltbagtech_whatisquiltbag.png)
@@ -25,20 +25,28 @@ The name of the file will be in blue.
 
 If the file is a Markdown file, and you don't know Markdown syntax, check out this little [Markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-## Option 2: Committing to the master branch
+## Option 2: Command-line Git: committing to the master branch
 
-Let's say that you want to suggest a change to a file in the repository https://github.com/quiltbagtech/whatisquiltbag.
+This method is faster and easier than Option 3, but you can only use this method if you are changing your own repository, or if the owner of the repository in question has given your account permission to push to the repository's master branch.
 
-To clone the repo to your computer: `git clone https://github.com/quiltbagtech/whatisquiltbag.git`
+Let's say that you want to suggest a change to a file in the repository https://github.com/quiltbagtech/whatisquiltbag; for instance, let's pretend that there's a file called `queer-stuff.html`, and it is on the master (default) branch.
 
-Navigate to that folder: `cd whatisquiltbag/`
-
-To see what branches are in the repo: `git checkout code-of-conduct`
-
-Then, make whatever changes you would like to make locally.
-
-To make a commit:
-* `git status` to see what's going on in your local version of the repository.
-* `git add [files]`, where `[files]` are the file paths to the changed files.
-* `git commit -m "a commit message"`, where `a commit message` is whatever you want the changes to be labelled with -- for instance, `git commit -m "changes code of conduct"`
-* finally, `git push origin code-of-conduct`
+1. If you have not already done so, [install Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your command line tool of choice.
+2. Download the 'remote repository' (the one online) to your computer.
+  * The command for this is `git clone`.
+  * When you download the repository, it will make a new directory as a child of the directory you are currently looking at in your CLI. So, if you are at Documents/Internets/Repos, and you clone the repository "ATerribleRepo", it will make Documents/Internets/Repos/ATerribleRepo, and populate that folder with every file in the remote repository.
+  * If you want to clone the QUILTBAG++ repository, the command is `git clone https://github.com/quiltbagtech/whatisquiltbag.git`. 
+3. In your command line tool, navigate to the directory that was just created with `git clone`.
+  * Keep in mind that you will not automatically be in the cloned repository.
+  * For unix-based computers (OSX or Linux), to clone the repo to your computer, and then, in bash, navigate immediately to that folder: `git clone https://github.com/quiltbagtech/whatisquiltbag.git; cd whatisquiltbag`
+4. Open `queer-stuff.html` in your code editor of choice, make your changes, and save the file.
+5. Tell git to track changes to the file you just edited
+  * `git add queer-stuff.html`
+6. Make sure git saw the changes you made
+  * `git status`
+7. Make a commit to your local version of the repository
+  * `git commit -m "Commit message goes here"`
+  * for instance, `git commit -m "Adds more queerness to queer-stuff.html"`
+8. Upload your local repository to the remote repository
+  * `git push origin master`
+9. You're done! Good job!
