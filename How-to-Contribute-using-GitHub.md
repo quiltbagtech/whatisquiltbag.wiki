@@ -27,7 +27,7 @@ If the file is a Markdown file, and you don't know Markdown syntax, check out th
 
 ## Option 2: Command-line Git: committing to the master branch
 
-This method is faster and easier than Option 3, but you can only use this method if you are changing your own repository, or if the owner of the repository in question has given your account permission to push to the repository's master branch.
+This method is faster and easier than forking and making a pull request, but you can only use this method if you are changing your own repository, or if the owner of the repository in question has given your account permission to push to the repository's master branch.
 
 Let's say that you want to suggest a change to a file in the repository https://github.com/quiltbagtech/whatisquiltbag; for instance, let's pretend that there's a file called `queer-stuff.html`, and it is on the master (default) branch.
 
