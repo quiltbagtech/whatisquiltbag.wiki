@@ -1,17 +1,17 @@
-**Recurse Center (formerly known as Hacker School)**
-Days: For Weekends
+**Recurse Center (formerly known as Hacker School)**  
+Days: For Weekends  
 Contact: Sonali
 
-**Brooklyn Public Library**
-For public events.
+**Brooklyn Public Library**  
+For public events.  
 Contact: Roo
 
-**Etsy**
+**Etsy**  
 Contact: Sonali
 
-**Building with ALP, SRLP...**
+**Building with ALP, SRLP...**  
 Contact: Roo
 
-**Vox**
-Maybe?
+**Vox**  
+Maybe?  
 Contact: Miriam
