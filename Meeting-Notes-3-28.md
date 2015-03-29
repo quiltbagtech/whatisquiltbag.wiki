@@ -60,7 +60,22 @@ Concerns
 	
 NUMBERS	
 How will we get an achieveable group to start with?
-	- Everyone on existing list invites 2
+	- Everyone on existing list invites 2-3
 	- ask for commits from folkx you invite
+	- Sonali feels that folkx are "banging down her door" to attend, worried about enuf space
 	
-	
+WHERE?
+Hacker school?
+Roo has access to Miss Major/Jay Toole/ALP/SRLP building
+Want to "use" companies? we ask they can't use us for publicity.
+Sonali has access to Etsy. [we need a rep for their office]
+Miriam has maybe access to Vox
+It is hard to find "neutral" space; def. want physcially accessible space.
+Brooklyn Public Library - Roo has been asked to teach classes there --> access to this space if the event cld be public.
+
+WHEN
+- evening during the week? saturday afternoon?
+- maybe switch weekday eve vs. workweek
+
+Consensus-ish:
+Monthly event. Every other month it'll be a weekend or a weekday eve.
