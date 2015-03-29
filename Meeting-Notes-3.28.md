@@ -60,9 +60,9 @@ Concerns
 	
 NUMBERS	
 How will we get an achieveable group to start with?
-	- Everyone on existing list invites 2-3
+	- ACTION: Everyone on existing list invites 2-3 of LGBTTQQII++ folks
 	- ask for commits from folkx you invite
-	- Sonali feels that folkx are "banging down her door" to attend, worried about enuf space
+	- Sonali feels that folkx are "banging down her door" to attend, worried about enuf space which is why we're using invites
 	
 WHERE?
 Hacker school?
@@ -76,6 +76,27 @@ Brooklyn Public Library - Roo has been asked to teach classes there --> access t
 WHEN
 - evening during the week? saturday afternoon?
 - maybe switch weekday eve vs. workweek
+- ACTION: PROPOSED DATE of FIRST BIG EVENT: Weds May 20 in the eve / 7pish & location TBD
 
 Consensus-ish:
 Monthly event. Every other month it'll be a weekend or a weekday eve.
+
+NOW WE NEED/WANT A WEB PRESENCE??!! LETS DISCUSS
+is .quilt a TLD? .tech is not. .nyc? .gay? quiltbagtech.nyc --> Roo will make this happen.
+
+Where to host?
+github.io / digitalocean / Robyn will make this part happen & share w a splash page [linking to the code of conduct in github], a non-linked page ppl can use to RSVP. 
+
+OK NOW WHAT WILL HAPPEN AT THIS EVENT??
+Emcee -- ??
+Intro -- by quiltbaggers
+Get to know timez: go-round/icebreakers
+Lightning talks: 3-5 ppl presenting
+Get to know timez: topic for discussion
+Social hour: we take our ppl around
+
+MORE ACTIONS
+- suggest 5 5-minute presenters
+
+UPCOMING MEETINGS
+- Saturday May 2, 2-4 at "formerly known as" Hacker School
