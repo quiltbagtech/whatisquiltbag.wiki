@@ -1,0 +1,18 @@
+# Organizational Documents
+* [[Code of Conduct Draft]]
+* [[Working Standard Meeting Agenda and Tools]]
+
+# Meeting Notes
+* [[Meeting Notes Dec. 6, 2014]]
+* [[Meeting Notes, January 3 2015]]
+* [[Meeting Notes: February 7, 2015]]
+* [[Meeting Notes 3.28]]
+* [[Meeting Notes 5 2 2015]]
+
+# Help Docs
+* [[How to use the github wiki]]
+* [[How to Contribute using GitHub]]
+
+# Resources
+* [[Spaces for Hosting Events]]
+* [[Queer and Trans Tech Projects]]
