@@ -9,7 +9,7 @@ http://harpjs.com/
 http://colorsublime.com/
 http://colorsafe.co/
 
-Robyn set up WordPress here: http://tech.nycqueer.org/
+Robyn set up WordPress here: <strike>http://tech.nycqueer.org/</strike> -- EDIT: Now at http://quiltbagtech.nyc
 
 ## Our event on May 20th
 
