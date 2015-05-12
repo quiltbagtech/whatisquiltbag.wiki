@@ -9,7 +9,7 @@ AND YOU'RE INVITED!
 
 When: Tuesday, May 26, 6pm - 8pm
 
-Where: Etsy HQ 55 Washington St. Suite 712 [1]
+Where: Etsy HQ 55 Washington St. Suite 712, DUMBO, Brooklyn [1]
 
 Please RSVP to let us know if you'll be joining us. If you can't come to this one, but would like to be involved in the future, please let us know.
 
