@@ -1,4 +1,4 @@
-Text of the invitation for eventbrite: https://www.eventbrite.com/edit?eid=16830071196
+Text of the invitation for eventbrite: http://www.eventbrite.com/e/quiltbag-extravaganza-tickets-16830071196
 
 ---
 
