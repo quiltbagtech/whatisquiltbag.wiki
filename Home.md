@@ -8,8 +8,6 @@ Once you have a github account, let us know so we can add you to the organizatio
 ## Purpose and Goals of QUILTBAG++
 _Add your notes and ideas below. If you prefer, you can create a new page for your notes and link to it._
 
-### Person
-Notes here
 
 ----
 
@@ -39,10 +37,6 @@ Some things I see QUILTBAG++ doing:
 
 ----
 
-### Person
-meow meow meow!
-
-----
 
 ### Sonali
 
