@@ -16,6 +16,8 @@ AND YOU'RE INVITED!
 
 **Where:** Etsy HQ 55 Washington St. Suite 712, DUMBO, Brooklyn [1]
 
+We'll provide beverage and homemade snacks.
+
 Please RSVP to let us know if you'll be joining us. If you can't come to this one, but would like to be involved in the future, please let us know.
 
 ACCESSIBILITY: The building is wheelchair accessible with a ramp outside and elevators inside. The restrooms are marked "Men" and "Women" and have multiple stalls. If you have other accessibility concerns, please contact us at quiltbagtech@gmail.com.
