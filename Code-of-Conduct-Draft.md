@@ -16,6 +16,7 @@ QUILTBAG++ NYC is a group that seeks to foster a respectful and accountable spac
 * Language that reinforces social structures of oppression will not be tolerated. 
 * Respect different communication styles. Don't dominate discussions; leave space for people who are more reserved.
 * No condescending behavior around technology skills. Approach people less experienced than you with generosity, not one-upsmanship.
+* No superfluous call-outs. 
 
 =====
 
