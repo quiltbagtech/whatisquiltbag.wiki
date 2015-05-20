@@ -11,6 +11,8 @@ _Sooo...._
 QUILTBAG++ NYC is a group that seeks to foster a respectful and accountable space. We want to provide guidelines and tools for being respectful, and in cases where that fails, guidelines and tools for being accountable. We acknowledge oppression exists in the world around us and we strive to avoid perpetuating these oppressions. We are working to remove barriers to participation for people who experience racism, sexism, misogyny, transphobia, transmisogyny, misogynoir, transmisogynoir, homophobia, femmephobia, classism, ageism, religious discrimination, ableism, fatphobia, and/or discrimination based on physical appearance, and avoid perpetuating these and other oppressions.
 
 #### What rules/ codes come out of them?
+* "If you get called out on something, apologize and learn from it" (via [Double Union](https://www.doubleunion.org/base_assumptions))
+* Consent is key: touching, photography/video, sexual imagery/language/attention
 
 =====
 
