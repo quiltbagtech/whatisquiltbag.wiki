@@ -1,1 +1,1 @@
-### Ideas for awesome QUILTBAG++ sponsored events (or activities as part of meetings/events)
+### Ideas for awesome QUILTBAG++ sponsored events 
