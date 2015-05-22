@@ -8,6 +8,8 @@
 
 * __Queer Nerd Camp__: A retreat somewhere out of the city where we teach and learn and hack together and maybe build a campfire.
 
+* __Weekday evening lightning tech talks__
+
 * __Tech Workshops for Activists__: Queer techies leading workshops for less-techie queer activists who want to add web (or other tech-related) skills to their social justice activism tool kit.
 
 * __Presentations at Conferences__: As QUILTBAG++ matures, consider presenting our work at conferences, for example: AMC, AlterConf
