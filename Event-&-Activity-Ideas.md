@@ -4,7 +4,7 @@
 
 * __Hack-a-thon for Queer and Trans Grassroots Organizations__ : Invite local organizations to present a technology problem and have teams work on projects that attempt to help address the problem. It would be great if it benefitted the orgs as much as the techies, maybe working more long-term with the orgs after the initial hack-a-thon ... or some way to make meaningful connections with the organizations. Would be great to focus on Trans and/or POC and/or youth.
 
-* __Unconference__ [about unconferences](http://en.wikipedia.org/wiki/Unconference)
+* __Unconference__ (http://en.wikipedia.org/wiki/Unconference)
 
 * __Queer Nerd Camp__: A retreat somewhere out of the city (or in the city) where we teach and learn and hack together and maybe build a campfire.
 
