@@ -12,4 +12,4 @@
 
 * __Presentations at Conferences__: As QUILTBAG++ matures, consider presenting our work at conferences, for example: AMC, AlterConf
 
-* __Weekday evening lightning talks__ Casual, Meet-Up-style meet and greet with refreshments and tech talks. There could be a certain number of talks scheduled in advance and 1 or 2 slots available on the fly, for anyone who shows up and wants to present.
+* __Weekday evening lightning talks__ Casual, Meet-Up-style meet and greet with refreshments and tech talks. There could be a certain number of talks scheduled in advance and 1 or 2 slots available on the fly, for anyone who shows up and wants to present. (http://perl.plover.com/lt/osc2003/lightning-talks.html)
