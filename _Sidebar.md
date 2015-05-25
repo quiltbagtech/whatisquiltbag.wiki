@@ -1,6 +1,7 @@
 # Organizational Documents
 * [[Code of Conduct Draft]]
 * [[Working Standard Meeting Agenda and Tools]]
+* [[Event & Activity Ideas]]
 
 # Meeting Notes
 * [[Meeting Notes Dec. 6, 2014]]
