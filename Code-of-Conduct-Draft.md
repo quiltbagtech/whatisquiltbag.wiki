@@ -12,7 +12,7 @@ QUILTBAG++ NYC is a group that seeks to foster a respectful and accountable spac
 
 #### What rules/ codes come out of them?
 * "If you get called out on something, apologize and learn from it" (via [Double Union](https://www.doubleunion.org/base_assumptions))
-* Consent is key: touching, photography/video, sexual imagery/language/attention
+* Consent is key: obtain it before touching, taking photography/video, using sexual imagery/language/attention.
 * Language that reinforces social structures of oppression will not be tolerated. 
 * Respect different communication styles. Don't dominate discussions; leave space for people who are more reserved.
 * No condescending behavior around technology skills. Approach people less experienced than you with generosity, not one-upsmanship.
