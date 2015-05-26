@@ -1,5 +1,11 @@
 # Most Desired:
 
+## Technologies & Topics Rated Above 3
+* JavaScript
+* Clojure
+* Ableism in Tech Spaces
+
+
 ##  5
 * Pair Programming w/ snacks 5!!!
 * snacks 5 5 5 
