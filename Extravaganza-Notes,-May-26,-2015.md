@@ -1,4 +1,5 @@
 # We prefer weeknights.
+* Lightning Talks on June 30th. It's a Tuesday.
 
 # Most Desired:
 
