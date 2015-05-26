@@ -1,23 +1,23 @@
 # Most Desired:
 
-* Node 
-* Python
-* JS
-* D3 
-* Clojure
-* CTX and other security learning things
-* encryption
-* Ableism in Tech Spaces
-* Homophobia at Work 
-* Mentorship Opportunities
-* Hanging Out / Community / Feelings 
-* Pair Programming w/ snacks
-* Hack nights 
-* Short 2-hour hackathons with themes 
-* snacks
-* Q&A / Happy Hour
-* Coworking
-* Lightning Talks
-* Workshops 
-* Unconference Weekend 
-* Queer Nerd Camp / Retreat with a Campfire
+* Node 3
+* Python 3
+* JS 4
+* D3 2
+* Clojure 3.2 type error
+* CTF and other security learning things 3
+* encryption 2
+* Ableism in Tech Spaces 3.14
+* Homophobia / Transphobia / Asshattery at Work 3
+* Mentorship Opportunities 4
+* Hanging Out / Community / Feelings 4.5
+* Pair Programming w/ snacks 5!!!
+* Hack nights 4
+* Short 2-hour hackathons with themes 3
+* snacks 5 5 5 
+* Q&A / Happy Hour 3
+* Coworking 4
+* Lightning Talks 5
+* Workshops 4
+* Unconference Weekend  3
+* Queer Nerd Camp / Retreat with a Campfire 7,000
