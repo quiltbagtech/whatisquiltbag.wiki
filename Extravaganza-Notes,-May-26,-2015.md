@@ -1,11 +1,21 @@
 # Most Desired:
 
+##  5
+
+
+## 4
+* JS 4
+
+## 3
+
 * Node 3
 * Python 3
-* JS 4
-* D3 2
 * Clojure 3.2 type error
 * CTF and other security learning things 3
+
+## 2
+* D3 2
+
 * encryption 2
 * Ableism in Tech Spaces 3.14
 * Homophobia / Transphobia / Asshattery at Work 3
