@@ -1,4 +1,6 @@
 # We prefer weeknights.
+
+# Next Event
 * Lightning Talks on June 30th. It's a Tuesday.
 * We will figure out speakers, topics, and how long via Slack!
 * IT IS A POTLUCK.
