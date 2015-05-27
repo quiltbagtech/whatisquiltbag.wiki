@@ -1,5 +1,5 @@
 # Next Event
-* Lightning Talks on June 30th. It's a Tuesday.
+* Lightning Talks / Hack & Tell on June 30th. It's a Tuesday.
 * Technical OR Social!
 * We will figure out speakers, topics, and how long via Slack!
 * IT IS A POTLUCK.
