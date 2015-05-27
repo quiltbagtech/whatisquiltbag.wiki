@@ -1,7 +1,7 @@
 # Proposals for lightning talks
 
 #### Cordova/PhoneGap
-How to build native apps using web technologies you already know (HTML/CSS/JS) Info: https://cordova.apache.org/ 
+How to build native apps using web technologies you already know (HTML/CSS/JS). Info: https://cordova.apache.org/ 
 
 Only if there is interest. Maybe put a "+1" here if you're interested?
 
