@@ -5,3 +5,10 @@ This is the home page of the wiki.
 
 Once you have a github account, let us know so we can add you to the organization. 
 
+### Currently of Interest
+* [[People & What They Can Teach]]
+* [[Lightning Talks]]
+* [[Extravaganza Notes, May 26, 2015]]
+
+### Always Relevant
+[[Code of Conduct Draft]]
