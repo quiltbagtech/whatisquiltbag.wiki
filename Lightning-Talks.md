@@ -1,9 +1,9 @@
 # Proposals for lightning talks
 
 #### Cordova/PhoneGap
-Only if there is interest. Info: https://cordova.apache.org/ 
+How to build native apps using web technologies you already know (HTML/CSS/JS) Info: https://cordova.apache.org/ 
 
-Maybe put a "+1" here if you're interested?
+Only if there is interest. Maybe put a "+1" here if you're interested?
 
 _~Robyn_
 
