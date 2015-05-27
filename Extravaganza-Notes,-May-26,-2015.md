@@ -14,7 +14,7 @@
 * Snaxx
 * Anti-Oppression Topic TBD
 
-# August 25th
+# August 25th 7pm
 
 * HackaTheme / Snackathon
 
