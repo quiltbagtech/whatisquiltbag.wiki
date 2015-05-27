@@ -1,6 +1,7 @@
 # We prefer weeknights.
 * Lightning Talks on June 30th. It's a Tuesday.
 * We will figure out speakers, topics, and how long via Slack!
+* IT IS A POTLUCK.
 
 # Most Desired:
 
