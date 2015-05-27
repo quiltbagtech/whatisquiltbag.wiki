@@ -11,7 +11,7 @@
 ## Technologies & Topics Rated Above 3
 * JavaScript
 * Clojure
-* Ableism in Tech Spaces
+* Ableism and Other Forms of Oppression in Tech Spaces
 
 
 ##  5
