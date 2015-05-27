@@ -6,6 +6,8 @@
 * IT IS A POTLUCK.
 * Bring a friend or two, but not more. We're building slowly. <3
 
+# Last Tuesday of the month for Summer Months!
+
 # Most Desired:
 
 ## Technologies & Topics Rated Above 3
