@@ -7,6 +7,14 @@
 
 # Last Tuesday of the month for Summer Months!
 
+# July
+
+
+# August
+
+
+
+
 # Most Desired:
 
 ## Technologies & Topics Rated Above 3
