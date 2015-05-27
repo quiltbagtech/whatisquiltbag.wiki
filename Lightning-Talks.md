@@ -11,5 +11,12 @@ _~Robyn_
 _~Somebody_
 #### Clojure
 _~Somebody_
+
 #### Javascript something something
 Please, edit this.
+
+#### Misc
+
+- **Han:** Setting up your .bashrc settings to have a nice command line to be your helper through the day.
+
+- **Han:** Quick run-down of various helpful text-manipulation shortcuts in Sublime Text, for more efficient coding!
