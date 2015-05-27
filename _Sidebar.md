@@ -2,6 +2,7 @@
 * [[Code of Conduct Draft]]
 * [[Working Standard Meeting Agenda and Tools]]
 * [[People & What They Can Teach]]
+* [[Lightning Talks]]
 
 # Meeting Notes
 * [[Meeting Notes Dec. 6, 2014]]
