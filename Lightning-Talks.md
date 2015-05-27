@@ -18,11 +18,4 @@ Depending on what folks are interested in, I could discuss...
 
 _~Han_
 
-#### SASS
-_~Somebody_
-#### Clojure
-_~Somebody_
-
-#### Javascript something something
-Please, edit this.
 
