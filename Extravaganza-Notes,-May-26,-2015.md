@@ -1,5 +1,6 @@
 # Next Event
 * Lightning Talks on June 30th. It's a Tuesday.
+* Technical OR Social!
 * We will figure out speakers, topics, and how long via Slack!
 * IT IS A POTLUCK.
 * Bring a friend or two, but not more. We're building slowly. <3
