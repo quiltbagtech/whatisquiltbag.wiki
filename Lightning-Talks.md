@@ -1,1 +1,13 @@
-# Proposals for lightning talks. 
+# Proposals for lightning talks
+
+#### Cordova/PhoneGap
+Only if there is interest. Info: https://cordova.apache.org/ 
+
+Maybe put a "+1" here if you're interested?
+
+_~Robyn_
+
+#### SASS
+
+#### Javascript something something
+Please, edit this.
