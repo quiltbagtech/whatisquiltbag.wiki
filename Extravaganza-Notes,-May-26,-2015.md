@@ -1,5 +1,5 @@
 # Next Event
-* Lightning Talks / Hack & Tell on June 30th. It's a Tuesday.
+* Lightning Talks / Hack & Tell on June 30th. It's a Tuesday. 7pm.
 * Technical OR Social!
 * We will figure out speakers, topics, and how long via Slack!
 * IT IS A POTLUCK.
@@ -7,8 +7,12 @@
 
 # Last Tuesday of the month for Summer Months!
 
-# July
+# July 28 7pm
 
+* JavaScript
+* Clojure 
+* Snaxx
+* Anti-Oppression Topic TBD
 
 # August
 
