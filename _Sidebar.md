@@ -2,6 +2,7 @@
 * [[Code of Conduct Draft]]
 * [[Working Standard Meeting Agenda and Tools]]
 * [[Event & Activity Ideas]]
+* [[People & What They Can Teach]]
 
 # Meeting Notes
 * [[Meeting Notes Dec. 6, 2014]]
