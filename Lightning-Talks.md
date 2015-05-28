@@ -18,4 +18,12 @@ Depending on what folks are interested in, I could discuss...
 
 _~Han_
 
+#### Grokking the language of Vim, or: How the heck do I remember all these commands?
+
+- When would I ever use something as obscure as <kbd>:g/something/m$</kbd>?
+- <kbd>maGd'a</kbd>? huh?
+- Once I learn the commands, how do I remember them?
+
+*~Griffin*
+
 
