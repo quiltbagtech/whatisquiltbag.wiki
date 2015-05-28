@@ -1,6 +1,6 @@
 _Version 1.1.0_
 
-# Standard Meeting Agendas:
+# Standard Meeting Agenda
 
 ## 1. Opener. 5 - 10 min.
 * Announcement: what our group is + summary of Code of Conduct
