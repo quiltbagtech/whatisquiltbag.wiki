@@ -16,7 +16,7 @@ Depending on what folks are interested in, I could discuss...
 
 - Setting up your .bashrc settings to have a nice command line to be your helper through the day.
 
-- Quick run-down of various helpful text-manipulation shortcuts in Sublime Text, for more efficient coding! _+1_
+- Quick run-down of various helpful text-manipulation shortcuts in Sublime Text, for more efficient coding! :+1:
 
 _~Han_
 
@@ -25,7 +25,8 @@ _~Han_
 - When would I ever use something as obscure as <kbd>:g/something/m$</kbd>?
 - <kbd>maGd'a</kbd>? huh? 
 - Once I learn the commands, how do I remember them?
-:_+1_:
+:+1: 
+
 *~Griffin*
 
 
