@@ -8,6 +8,7 @@ Once you have a github account, let us know so we can add you to the organizatio
 ### Currently of Interest
 * [[People & What They Can Teach]]
 * [[Lightning Talks]]
+* [[Requests for Lightning Talks and Workshops]]
 * [[Extravaganza Notes, May 26, 2015]]
 
 ### Always Relevant
