@@ -18,5 +18,6 @@
 * [[How to Contribute using GitHub]]
 
 # Resources
+* [[Who We Are]]
 * [[Spaces for Hosting Events]]
 * [[Queer and Trans Tech Projects]]
