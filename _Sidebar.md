@@ -3,6 +3,7 @@
 * [[Working Standard Meeting Agenda and Tools]]
 * [[People & What They Can Teach]]
 * [[Lightning Talks]]
+* [[Requests for Lightning Talks and Workshops]]
 
 # Meeting Notes
 * [[Meeting Notes Dec. 6, 2014]]
