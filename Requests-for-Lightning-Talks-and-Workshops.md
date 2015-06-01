@@ -5,3 +5,4 @@ _You can also `:+1:` if the thing you want is already listed_
 * Build tools (Grunt, Gulp, Bower, etc.)
 * Unit testing
 * Advanced Git (ex: resolving conflicts)
+* Node.js
