@@ -31,6 +31,8 @@ _~Han_
 
 A quick run through the ups and downs of a project I'm in the middle of for algorithmically generating 3D-printable mobiles. Processing libraries and their quirks, differences between the model and the object, revisiting high school algebra, and getting to a reasonable proof of concept before realizing I've been thinking about the whole thing upside down.
 
+:+1: 
+
 *~Daniel S. (new person at next meeting; friend of Robyn)*
 
 
