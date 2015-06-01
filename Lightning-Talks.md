@@ -2,7 +2,7 @@
 _No commitment required. Generating ideas here._ If someone else's proposal interests you, add a `:+1:` (aka thumbs up)
 
 #### Cordova/PhoneGap
-How to build native apps using web technologies you already know (HTML/CSS/JS). Info: https://cordova.apache.org/ 
+Build native apps using web technologies you already know (HTML/CSS/JS). Info: https://cordova.apache.org/ 
 
 :+1:
 
