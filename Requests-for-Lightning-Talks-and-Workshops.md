@@ -4,3 +4,4 @@ _You can also `:+1:` if the thing you want is already listed_
 * Sass
 * Build tools (Grunt, Gulp, Bower, etc.)
 * Unit testing
+* Advanced Git (ex: resolving conflicts)
