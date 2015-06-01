@@ -4,8 +4,6 @@ _No commitment required. Generating ideas here._ If someone else's proposal inte
 #### Cordova/PhoneGap
 How to build native apps using web technologies you already know (HTML/CSS/JS). Info: https://cordova.apache.org/ 
 
-Only if there is interest. Maybe put a "+1" here if you're interested?
-
 :+1:
 
 _~Robyn_
@@ -47,11 +45,15 @@ What does it actually mean? How does it work? Lay explanation of some fun math, 
 Encrypted messaging and calling apps for your mobile device.
 https://whispersystems.org/
 
+:+1: 
+
 *~Roo*
 
 #### Setting up Peerio
 
 Encrypted messaging and file sharing app for your computer.
 https://peerio.com
+
+:+1: 
 
 *~Roo*
