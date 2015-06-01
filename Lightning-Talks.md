@@ -34,3 +34,24 @@ _~Han_
 A quick run through the ups and downs of a project I'm in the middle of for algorithmically generating 3D-printable mobiles. Processing libraries and their quirks, differences between the model and the object, revisiting high school algebra, and getting to a reasonable proof of concept before realizing I've been thinking about the whole thing upside down.
 
 *~Daniel S. (new person at next meeting; friend of Robyn)*
+
+
+#### Intro to Encryption
+
+What does it actually mean? How does it work? Lay explanation of some fun math, and what a "key" is.
+
+*~Roo*
+
+#### Setting up Signal/TextSecure/RedPhone
+
+Encrypted messaging and calling apps for your mobile device.
+https://whispersystems.org/
+
+*~Roo*
+
+#### Setting up Peerio
+
+Encrypted messaging and file sharing app for your computer.
+https://peerio.com
+
+*~Roo*
