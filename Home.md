@@ -8,6 +8,7 @@ This is the home page of the wiki.
 * [[Lightning Talks]]
 * [[Requests for Lightning Talks and Workshops]]
 * [[Extravaganza Notes, May 26, 2015]]
+* [[Who We Are]]
 
 ### Always Relevant
 [[Code of Conduct Draft]]
