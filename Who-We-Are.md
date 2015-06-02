@@ -32,7 +32,7 @@ What kind of work do you do? Level of detail is up to you. Last names optional. 
 
 * **Nikki**
 
-* **Robyn Overstreet.** Instructor and Researcher at NYU's Interactive Telecommunications Program (ITP). PHP, Javascript, databases of various sorts. http://robynoverstreet.com @robynover
+* **Robyn Overstreet.** Instructor and Researcher at NYU's Interactive Telecommunications Program (ITP). PHP, Javascript, databases of various sorts. http://robynoverstreet.com @robynover (she/her)
 
 * **Sophie H.**
 
