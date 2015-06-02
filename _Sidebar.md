@@ -1,6 +1,7 @@
 # Organizational Documents
 * [[Code of Conduct Draft]]
 * [[Working Standard Meeting Agenda and Tools]]
+* [[Who We Are]]
 * [[People & What They Can Teach]]
 * [[Lightning Talks]]
 * [[Requests for Lightning Talks and Workshops]]
@@ -18,6 +19,5 @@
 * [[How to Contribute using GitHub]]
 
 # Resources
-* [[Who We Are]]
 * [[Spaces for Hosting Events]]
 * [[Queer and Trans Tech Projects]]
