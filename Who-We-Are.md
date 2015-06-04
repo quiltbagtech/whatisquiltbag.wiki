@@ -6,7 +6,8 @@ What kind of work do you do? Level of detail is up to you. Last names optional. 
 
 * **Niko N.**
 
-* **Colin R.**
+* **Colin R.** Web Developer (mostly backend) @ Etsy. PHP and Javascript professionally;
+Clojure, Python, Haskell, anything-just-fuck-me-up in my spare time. colinarobinson@gmail.com They/Them
 
 * **Decky C.**
 
