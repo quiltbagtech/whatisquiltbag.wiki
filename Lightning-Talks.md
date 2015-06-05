@@ -31,7 +31,7 @@ _~Han_
 
 A quick run through the ups and downs of a project I'm in the middle of for algorithmically generating 3D-printable mobiles. Processing libraries and their quirks, differences between the model and the object, revisiting high school algebra, and getting to a reasonable proof of concept before realizing I've been thinking about the whole thing upside down.
 
-:+1: 
+:+1: :+1:
 
 *~Daniel S. (new person at next meeting; friend of Robyn)*
 
@@ -64,7 +64,7 @@ https://peerio.com
 
 I know a lot about knitting machines and not very much about hardware, and I've successfully hacked my knitting machine with an Arduino! (blog posts: http://alliejon.es/blog/2014/12/02/adventures-in-knitting-machine-hacking)
 
-:+1: 
+:+1: :+1:
 
 *Allie*
 
