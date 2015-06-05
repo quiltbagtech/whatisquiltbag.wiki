@@ -7,3 +7,4 @@ _You can also `:+1:` if the thing you want is already listed_
 * Advanced Git (ex: resolving conflicts)
 * Node.js
 * Arduino
+* MongoDB
