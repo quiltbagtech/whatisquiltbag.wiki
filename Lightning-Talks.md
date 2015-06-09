@@ -4,7 +4,7 @@ _No commitment required. Generating ideas here._ If someone else's proposal inte
 #### Cordova/PhoneGap
 Build native apps using web technologies you already know (HTML/CSS/JS). Info: https://cordova.apache.org/ 
 
-:+1:
+:+1: :+1:
 
 _~Robyn_
 
@@ -16,6 +16,8 @@ Depending on what folks are interested in, I could discuss...
 
 - Quick run-down of various helpful text-manipulation shortcuts in Sublime Text, for more efficient coding! :+1:
 
+:+1:
+
 _~Han_
 
 #### Grokking the language of Vim, or: How the heck do I remember all these commands?
@@ -23,7 +25,8 @@ _~Han_
 - When would I ever use something as obscure as <kbd>:g/something/m$</kbd>?
 - <kbd>maGd'a</kbd>? huh? 
 - Once I learn the commands, how do I remember them?
-:+1: 
+
+:+1:  :+1:
 
 *~Griffin*
 
@@ -39,6 +42,8 @@ A quick run through the ups and downs of a project I'm in the middle of for algo
 #### Intro to Encryption
 
 What does it actually mean? How does it work? Lay explanation of some fun math, and what a "key" is.
+
+:+1:
 
 *~Roo*
 
@@ -71,6 +76,8 @@ I know a lot about knitting machines and not very much about hardware, and I've 
 #### Intro to CouchDB
 CouchDB is a JSON document-based database that runs using standard HTTP requests (REST). It's a great way to learn about NoSQL databases, is easy to install on your local machine, and comes with a web-based GUI tool called Futon to get you started quickly. http://couchdb.apache.org/
 
+:+1:
+
 *~Robyn*
 
 #### Intro to Git
@@ -83,8 +90,8 @@ GitHub Pages and Jekyll allow you got make free websites hosted on GitHub - cool
 
 *~_Harlan_*
 
-#### Intro to RESTFUL APIs
-APIs defined a way for applications to get data from one another. RESTful APIs allow a standardized set of interactions that let developers know how to interact quickly.
+#### Intro to RESTful APIs
+APIs define a way for applications to get data from one another. RESTful APIs allow a standardized set of interactions that let developers know how to interact quickly.
 
 We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios
 
