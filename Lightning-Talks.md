@@ -72,3 +72,18 @@ I know a lot about knitting machines and not very much about hardware, and I've 
 CouchDB is a JSON document-based database that runs using standard HTTP requests (REST). It's a great way to learn about NoSQL databases, is easy to install on your local machine, and comes with a web-based GUI tool called Futon to get you started quickly. http://couchdb.apache.org/
 
 *~Robyn*
+
+#### Intro to Git
+Git is the version control system that backs GitHub. It's an invaluable tool for developers and people interested in versioning documents. 
+
+*~_Harlan*
+
+#### Creating a free website with GitHub Pages and Jekyll
+GitHub Pages and Jekyll allow you got make free websites hosted on GitHub - cool!
+
+*~_Harlan*
+
+#### Intro to RESTFUL APIs
+APIs defined a way for applications to get data from one another. RESTful APIs allow a standardized set of interactions that let developers know how to interact quickly.
+
+*~_Harlan*
