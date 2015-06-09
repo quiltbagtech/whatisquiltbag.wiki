@@ -76,14 +76,17 @@ CouchDB is a JSON document-based database that runs using standard HTTP requests
 #### Intro to Git
 Git is the version control system that backs GitHub. It's an invaluable tool for developers and people interested in versioning documents. 
 
-*~_Harlan*
+*~_Harlan_*
 
 #### Creating a free website with GitHub Pages and Jekyll
 GitHub Pages and Jekyll allow you got make free websites hosted on GitHub - cool!
 
-*~_Harlan*
+*~_Harlan_*
 
 #### Intro to RESTFUL APIs
 APIs defined a way for applications to get data from one another. RESTful APIs allow a standardized set of interactions that let developers know how to interact quickly.
 
-*~_Harlan*
+We can look at cool API, the Refuge Restrooms API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios
+
+*~_Harlan_*
+
