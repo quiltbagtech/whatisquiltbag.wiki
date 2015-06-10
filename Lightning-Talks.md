@@ -97,3 +97,8 @@ We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API,
 
 *~_Harlan_*
 
+
+
+
+----
+**Footnote:** For talks you'd like to see in the future, update [[Requests for Lightning Talks and Workshops]]. While you're here, consider adding yourself to the pages [[Who We Are]] and [[People & What They Can Teach]]  
