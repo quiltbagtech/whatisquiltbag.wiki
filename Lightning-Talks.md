@@ -1,5 +1,5 @@
 # Proposals for lightning talks
-_No commitment required. Generating ideas here._ If someone else's proposal interests you, add a `:+1:` (aka thumbs up)
+_For the proposals that most interest you, add a `:+1:` (aka thumbs up)
 
 #### Cordova/PhoneGap
 Build native apps using web technologies you already know (HTML/CSS/JS). Info: https://cordova.apache.org/ 
@@ -93,7 +93,7 @@ GitHub Pages and Jekyll allow you got make free websites hosted on GitHub - cool
 #### Intro to RESTful APIs
 APIs define a way for applications to get data from one another. RESTful APIs allow a standardized set of interactions that let developers know how to interact quickly.
 
-We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios
+We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios :+1:
 
 *~_Harlan_*
 
