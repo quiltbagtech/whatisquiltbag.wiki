@@ -95,7 +95,7 @@ APIs define a way for applications to get data from one another. RESTful APIs al
 
 We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios 
 
-:+1: (_for Refuge Restrooms talk_)
+:+1: (_for Refuge Restrooms talk specifically_)
 
 *~_Harlan_*
 
