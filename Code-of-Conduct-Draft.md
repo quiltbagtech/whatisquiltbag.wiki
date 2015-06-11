@@ -58,3 +58,23 @@ _On Setting Rules_
 * Rules around microaggressions, respectfulness, and acknowledgement of structural oppression, VS rules around outright harassment (gamergate-style terribleness) --- not always a bright line, but the consequences could be very different. 
 * If you're violating the Code of Conduct at the conference and someone reports you, they escort you out with no refund. Still need a way to discuss what's happened afterwards with the violator. (from SASS Conf)
 * (as above) Every event starts with intro to the rules ... everyone must explicitly agree (as opposed to a conference where it might be on the web site but never mentioned.)
+
+
+_Meeting Etiquette: A few relevant guidelines borrowed from Queer Mental Health Initiative_
+* Respect each other's names, pronouns, and experiences. Avoid making judgements or
+assumptions about other people's experiences or identities.
+	* If you misgender someone, please apologize. The goal is to make everyone feel
+safe at these meetings.
+	* Try to refrain from contradicting others' experiences. We all come from different
+perspectives, and we do not all have to agree. However, if someone says
+something that offends you, please refer to the "Ouch" rule.
+
+* "Ouch": If someone says something that upsets or offends you, say, "Ouch." Then explain what
+upset you using an "I" statement. Please refrain from confrontational language. The
+group will then talk together to reach a peaceful solution.
+
+* Step Up / Step Back:
+	* If you have something to add and are generally quiet, speak up! You may say
+something that helps someone else.
+	* If you are talking a lot, or giving a lot of advice, please step back. Even if you have
+something to add, give everyone a chance to express themselves.
