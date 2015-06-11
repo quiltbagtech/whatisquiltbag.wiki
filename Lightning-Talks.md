@@ -26,7 +26,7 @@ _~Han_
 - <kbd>maGd'a</kbd>? huh? 
 - Once I learn the commands, how do I remember them?
 
-:+1:  :+1: :+1:
+:+1:  :+1: :+1: :+1:
 
 *~Griffin*
 
@@ -34,7 +34,7 @@ _~Han_
 
 A quick run through the ups and downs of a project I'm in the middle of for algorithmically generating 3D-printable mobiles. Processing libraries and their quirks, differences between the model and the object, revisiting high school algebra, and getting to a reasonable proof of concept before realizing I've been thinking about the whole thing upside down.
 
-:+1: :+1: :+1:
+:+1: :+1: :+1: :+1:
 
 *~Daniel S. (new person at next meeting; friend of Robyn)*
 
@@ -95,7 +95,7 @@ APIs define a way for applications to get data from one another. RESTful APIs al
 
 We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios 
 
-:+1: (_for Refuge Restrooms talk specifically_)
+:+1: :+1: (_for Refuge Restrooms talk specifically_)
 
 *~_Harlan_*
 
