@@ -8,3 +8,5 @@ _You can also `:+1:` if the thing you want is already listed_
 * Node.js
 * Arduino
 * MongoDB
+* Mesh Networks
+* Review of basic circuitry concepts/ physical computing
