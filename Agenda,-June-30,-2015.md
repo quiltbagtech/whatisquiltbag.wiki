@@ -5,15 +5,14 @@
 * Intros &/or friendly get comfy activities
 
 ## 2. Lightning Talks. ~45min. 
-To be decided from proposals on [[Lightning Talks]] page. 5 min. each with some amount of time for Q & A == 6 or 7 talks
+To be decided from proposals on [[Lightning Talks]] page. 5 min. each with some amount of time for Q & A == about 6 talks
 
 1. 
 2. 
 3. 
 4. 
 5. 
-6. 
-7.  
+6.  
 
 ## 3. Anti-oppression discussion: Ableism in tech. 20 min. 
 We need a person or people to volunteer to kick off/ frame the discussion, and/or pose questions to get us started. Probably a designated facilitator too.
