@@ -60,7 +60,9 @@ _On Setting Rules_
 * (as above) Every event starts with intro to the rules ... everyone must explicitly agree (as opposed to a conference where it might be on the web site but never mentioned.)
 
 
-_Meeting Etiquette: A few relevant guidelines borrowed from Queer Mental Health Initiative_
+_Meeting Etiquette_ 
+
+_A few relevant guidelines borrowed from Queer Mental Health Initiative_:
 * Respect each other's names, pronouns, and experiences. Avoid making judgements or
 assumptions about other people's experiences or identities.
 	* If you misgender someone, please apologize. The goal is to make everyone feel
