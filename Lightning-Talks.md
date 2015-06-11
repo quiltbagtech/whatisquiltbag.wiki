@@ -14,9 +14,9 @@ Depending on what folks are interested in, I could discuss...
 
 - Setting up your .bashrc settings to have a nice command line to be your helper through the day.
 
-- Quick run-down of various helpful text-manipulation shortcuts in Sublime Text, for more efficient coding! :+1:
+- Quick run-down of various helpful text-manipulation shortcuts in Sublime Text, for more efficient coding!
 
-:+1: :+1:
+:+1: :+1: :+1: 
 
 _~Han_
 
