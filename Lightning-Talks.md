@@ -74,6 +74,8 @@ I know a lot about knitting machines and not very much about hardware, and I've 
 *Allie*
 
 #### Generative Art with Sass
+:+1: 
+
 *~Miriam*
 
 #### Intro to CouchDB
