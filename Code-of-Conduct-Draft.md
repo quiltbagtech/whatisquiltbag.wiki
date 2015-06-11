@@ -65,8 +65,7 @@ _Meeting Etiquette_
 _A few relevant guidelines borrowed from Queer Mental Health Initiative_:
 * Respect each other's names, pronouns, and experiences. Avoid making judgements or
 assumptions about other people's experiences or identities.
-	* If you misgender someone, please apologize. The goal is to make everyone feel
-safe at these meetings.
+	* If you misgender someone, please apologize. 
 	* Try to refrain from contradicting others' experiences. We all come from different
 perspectives, and we do not all have to agree. However, if someone says
 something that offends you, please refer to the "Ouch" rule.
