@@ -76,7 +76,7 @@ I know a lot about knitting machines and not very much about hardware, and I've 
 #### Generative Art with Sass
 :+1: 
 
-*~Miriam*
+*~Miriam N.*
 
 #### Intro to CouchDB
 CouchDB is a JSON document-based database that runs using standard HTTP requests (REST). It's a great way to learn about NoSQL databases, is easy to install on your local machine, and comes with a web-based GUI tool called Futon to get you started quickly. http://couchdb.apache.org/
