@@ -26,7 +26,7 @@ _~Han_
 - <kbd>maGd'a</kbd>? huh? 
 - Once I learn the commands, how do I remember them?
 
-:+1:  :+1: :+1: :+1:
+:+1:  :+1: :+1: :+1: :+1:
 
 *~Griffin*
 
@@ -81,7 +81,7 @@ I know a lot about knitting machines and not very much about hardware, and I've 
 #### Intro to CouchDB
 CouchDB is a JSON document-based database that runs using standard HTTP requests (REST). It's a great way to learn about NoSQL databases, is easy to install on your local machine, and comes with a web-based GUI tool called Futon to get you started quickly. http://couchdb.apache.org/
 
-:+1: :+1:
+:+1: :+1: :+1:
 
 *~Robyn*
 
