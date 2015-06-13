@@ -1,11 +1,11 @@
 Hello and welcome! This is the home page of the QUILTBAG++ wiki.
 
 ### Currently of Interest
-* [[Lightning Talks]]
+* [[Lightning Talks]] <--- propose or vote on proposed talks/demos
 * [[Requests for Lightning Talks and Workshops]]
-* [[People & What They Can Teach]]
+* [[People & What They Can Teach]] 
 * [[Extravaganza Notes, May 26, 2015]]
-* [[Who We Are]]
+* [[Who We Are]]  <--- add yourself!
 * [[Agenda, June 30, 2015]]
 
 ### Always Relevant
