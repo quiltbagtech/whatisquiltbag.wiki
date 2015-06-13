@@ -2,7 +2,7 @@
 _You can also `:+1:` if the thing you want is already listed_
 
 * Sass
-* Build tools (Grunt, Gulp, Bower, etc.)
+* Build tools (Grunt, Gulp, etc.)
 * Unit testing
 * Advanced Git (ex: resolving conflicts)
 * Node.js
