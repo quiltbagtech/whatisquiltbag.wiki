@@ -1,4 +1,5 @@
-# Proposals for lightning talks
+# Proposals for lightning talks, June 30
+
 For the proposals that most interest you, add a `:+1:` (aka thumbs up)
 
 #### Cordova/PhoneGap
