@@ -26,7 +26,7 @@ _~Han_
 - <kbd>maGd'a</kbd>? huh? 
 - Once I learn the commands, how do I remember them?
 
-:+1:  :+1: :+1: :+1: :+1:
+:+1:  :+1: :+1: :+1: :+1: :+1:
 
 *~Griffin*
 
@@ -69,7 +69,7 @@ https://peerio.com
 
 I know a lot about knitting machines and not very much about hardware, and I've successfully hacked my knitting machine with an Arduino! (blog posts: http://alliejon.es/blog/2014/12/02/adventures-in-knitting-machine-hacking)
 
-:+1: :+1:
+:+1: :+1: :+1:
 
 *Allie*
 
@@ -100,7 +100,7 @@ APIs define a way for applications to get data from one another. RESTful APIs al
 
 We can look at cool API, the [Refuge Restrooms](http://refugerestrooms.org) API, that lists 'safe' and/or accessible restrooms for trans people - and how it was used to make the iOS app complement to the website http://bit.ly/refuge-ios 
 
-:+1: :+1: (_for Refuge Restrooms talk specifically_)
+:+1: :+1: :+1: (_for Refuge Restrooms talk specifically_)
 
 *~_Harlan_*
 
