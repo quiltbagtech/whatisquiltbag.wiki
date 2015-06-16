@@ -58,7 +58,7 @@ https://peerio.com
 
 I know a lot about knitting machines and not very much about hardware, and I've successfully hacked my knitting machine with an Arduino! (blog posts: http://alliejon.es/blog/2014/12/02/adventures-in-knitting-machine-hacking)
 
-:+1: :+1: :+1:
+:+1: :+1: :+1: :+1:
 
 *Allie*
 
