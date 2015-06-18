@@ -1,7 +1,7 @@
 Hello and welcome! This is the home page of the **QUILTBAG++ wiki**.
 
 ### Currently of Interest
-* [[Lightning Talks]] <--- propose or vote on proposed talks/demos
+* [[Lightning Talks]]
 * [[Requests for Lightning Talks and Workshops]]
 * [[People & What They Can Teach]] 
 * [[Extravaganza Notes, May 26, 2015]]
