@@ -19,6 +19,7 @@ To be decided from proposals on [[Lightning Talks]] page. 5 min. each with some 
 ## 3. Anti-oppression discussion: Ableism in tech. 20 min. 
 
 Facilitator: Roo
+
 Discussion topics TBD. See pinned items in Slack #ableism_in_tech
 
 ## 4. The Next Meeting. ~5 min.
