@@ -5,7 +5,7 @@
 * Intros &/or friendly get comfy activities
 
 ## 2. Lightning Talks. ~45min. 
-To be decided from proposals on [[Lightning Talks]] page. 5 min. each with some amount of time for Q & A == about 6 talks
+5 min. each with some time for Q & A 
 
 1. Grokking the language of Vim - Griffin 
 1. Setting Up Signal/TextSecure/RedPhone - Roo
