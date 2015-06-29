@@ -11,7 +11,7 @@
 1. Setting Up Signal/TextSecure/RedPhone - Roo
 1. Intro to CouchDB - Robyn
 1. Algorithmic Mobiles - Daniel (new person)
-1. Knitting Maching Hacking - Allie 
+1. Knitting Machine Hacking - Allie 
 1. RESTful APIs/ Refuge Restrooms - Harlan (new person)
 
  
