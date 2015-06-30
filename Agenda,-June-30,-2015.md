@@ -7,6 +7,8 @@
 ## 2. Lightning Talks. ~45min. 
 5 min. each with some time for Q & A 
 
+Relevant from Recurse Center's [Social Rules](https://www.recurse.com/manual#sub-sec-social-rules): No feigning surprise. No well-actuallys.
+
 1. Grokking the language of Vim - Griffin 
 1. Setting Up Signal/TextSecure/RedPhone - Roo
 1. Intro to CouchDB - Robyn
