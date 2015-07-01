@@ -15,7 +15,7 @@ QUILTBAG++ NYC is a group that seeks to foster a respectful and accountable spac
 * Consent is key: obtain it before touching, taking photography/video, using sexual imagery/language/attention.
 * Language that reinforces social structures of oppression will not be tolerated. 
 * Respect different communication styles. Don't dominate discussions; leave space for people who are more reserved.
-* No condescending behavior around technology skills. Approach people less experienced than you with generosity, not one-upsmanship.
+* No condescending behavior around technology skills. Approach people less experienced than you with generosity, not one-upsmanship. See Recurse Center's [No Feigning Surprise](https://www.recurse.com/manual#no-feigned-surprise) and [No Well Actuallys](https://www.recurse.com/manual#no-well-actuallys) in their [Social Rules](https://www.recurse.com/manual#sub-sec-social-rules)
 * No superfluous call-outs. 
 
 =====
