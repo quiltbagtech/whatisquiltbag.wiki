@@ -40,3 +40,5 @@ Clojure, Python, Haskell, anything-just-fuck-me-up in my spare time. colinarobin
 * **Han Y.**
 
 * **Harlan Kellaway**. iOS Engineer. Swift, Objective-C, Git, interested in API design. Made the iOS app for [Refuge Restrooms](http://refugerestrooms.org). http://harlankellaway.com @HarlanKellaway He/Him/His
+
+* **Rachelle F.** Web Development Immersive student at General Assembly. Interested in js, Node.js, UX. 
