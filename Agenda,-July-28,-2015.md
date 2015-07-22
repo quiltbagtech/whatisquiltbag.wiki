@@ -7,7 +7,7 @@
 * Allie, My adventures in knitting machine hacking
 
 ## 3. Quick Coding Challenges ~ 60 min.
-- pair or groups, based on preferred programming language
+- Pair or groups, organized around preferred programming language
 
 ## 4. Check in and housekeeping ~20 min. 
 General check-in about what's coming up with the group and what needs to be done. Opportunity to raise issues. Nail down details for Queer Nerd Camp, Sept. 18 - 20.
