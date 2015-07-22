@@ -4,7 +4,7 @@
 
 ## 2. Lightning Talks ~15 min.
 * Decky
-* possibly one other person? Allie?
+* Allie, My adventures in knitting machine hacking
 
 ## 3. Quick Coding Challenges ~ 60 min.
 - pair or groups, based on preferred programming language
