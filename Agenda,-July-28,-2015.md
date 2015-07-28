@@ -3,7 +3,7 @@
 * Intros &/or friendly get comfy activities 
 
 ## 2. Lightning Talks ~15 min.
-* Decky
+* Decky, TBA
 * Allie, My adventures in knitting machine hacking
 
 ## 3. Quick Coding Challenges ~ 60 min.
