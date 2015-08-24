@@ -5,7 +5,7 @@
 ## 2. Lightning Talks. ~15 min.
 * One or two informal ~5 min. presentations from group members on any remotely tech-related topics. 
 * **Add your name here if you'd like to present**
-Luna Lunapiena - How to Be A Healthy Programmer
+* Luna Lunapiena - How to Be A Healthy Programmer
 
 ## 3. Coding Challenges (non-coders welcome!) ~50 min. 
 Alison and Becca will develop and introduce the challenge/s.
