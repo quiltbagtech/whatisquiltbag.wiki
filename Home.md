@@ -1,7 +1,7 @@
 Hello and welcome! This is the home page of the **QUILTBAG++ wiki**.
 
 ### Currently of Interest
-* Sept Agenda
+* [[Agenda September 29, 2015]]
 * [[Requests for Lightning Talks and Workshops]]
 * [[People & What They Can Teach]] 
 * [[Who We Are]]  <--- add yourself!
