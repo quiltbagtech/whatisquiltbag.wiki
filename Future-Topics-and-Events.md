@@ -1,5 +1,5 @@
 
-## Most Popular Technologies & Topics (via May meeting votes)
+## Most Popular Technologies & Topics
 * JavaScript
 * Clojure
 * Ableism and Other Forms of Oppression in Tech Spaces
