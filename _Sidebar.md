@@ -15,6 +15,7 @@
 * [[Extravaganza Notes, May 26, 2015]]
 * [[Agenda, June 30, 2015]]
 * [[June 30 Lightning talk notes]]
+* [[NerdCamp notes: Sept 20, 2015]]
 
 # Help Docs
 * [[How to use the github wiki]]
