@@ -16,6 +16,7 @@
 * [[Agenda, June 30, 2015]]
 * [[June 30 Lightning talk notes]]
 * [[NerdCamp notes: Sept 20, 2015]]
+* [[Meeting Notes 9 29 15]]
 
 # Help Docs
 * [[How to use the github wiki]]
