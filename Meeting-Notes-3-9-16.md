@@ -17,7 +17,7 @@
 ** Miriam: there are folks at ETSY doing that work
 ** Alison: We are also about to start doing that process
 
-* Paul: Google has a conference room. There are folks there interested in connecting with other folks.
+* Paul: My (former) company are planning an internal transgender/queer meet in the bay area. There are folks there interested in connecting with other folks at other places for shared experiences.
 
 * The most common modality was a few small 5-15m skillshares, then hanging out.
 * That came to a halt because a lot of us are coming to this after work. If there are things folks want to learn, we could do it on a weekend. If we frame it as what we want to learn as opposed to what we happen to know.
