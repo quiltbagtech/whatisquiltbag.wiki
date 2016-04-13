@@ -9,3 +9,10 @@
 * __Allie__ -- JS build tools (Grunt, Gulp) and module systems/bundlers (Browserify, Webpack) (lots of subtopics here: specific usage of any of these, why you should totally use them, what the differences between them are, the overlap between these two kinds of tools). Backbone. React/Flux/ImmutableJS/the challenges of integrating React into existing code. Node (maybe it would be cool to work through some [nodeschool](http://nodeschool.io/) stuff together?). Writing maintainable Sass/CSS (concepts from BEM/OOCSS/SMACSS). Dev tools tricks.
 
 * __Harlan__ -- iOS, Objective-C, Swift, Git, APIs/REST, Jekyll
+
+
+***
+
+**Also see**
+
+[[Requests for Lightning Talks and Workshops]]
