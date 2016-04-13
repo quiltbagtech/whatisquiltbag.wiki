@@ -14,5 +14,6 @@ _You can also `:+1:` if the thing you want is already listed_
 
 ***
 
+**Also see**
 
-[Past lightning talk requests](/quiltbagtech/whatisquiltbag/wiki/Lightning-Talks)
+[[People & What They Can Teach]] | [Past lightning talk requests](/quiltbagtech/whatisquiltbag/wiki/Lightning-Talks)
