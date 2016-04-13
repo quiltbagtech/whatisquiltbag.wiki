@@ -10,3 +10,9 @@ _You can also `:+1:` if the thing you want is already listed_
 * MongoDB
 * Mesh Networks
 * Review of basic circuitry concepts/ physical computing
+
+
+***
+
+
+[Past lightning talk requests](/quiltbagtech/whatisquiltbag/wiki/Lightning-Talks)
