@@ -1,7 +1,7 @@
 ## 2016
 
-* April 12, 2016
-* March 9, 2016: [Meeting Notes](https://github.com/quiltbagtech/whatisquiltbag/wiki/Meeting-Notes-3-9-16)
+* April 12, 2016: [agenda](https://github.com/quiltbagtech/whatisquiltbag/wiki/Meeting-Agenda:-April-12,-2016)
+* March 9, 2016: [meeting notes](https://github.com/quiltbagtech/whatisquiltbag/wiki/Meeting-Notes-3-9-16)
 
 
 ## 2015
